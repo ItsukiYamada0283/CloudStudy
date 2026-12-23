@@ -98,4 +98,4 @@ flowchart TD
 
 [全体目次](../README.md)　·　[この部の目次](README.md)　·　[用語集](../GLOSSARY.md)
 
-[← 3-6　最後の一席を正しく予約する](06-rds.md)　｜　[→ 4-1　インフラの設計をコードに残す](../04-terraform/01-iac.md)
+[← 3-6　最後の一席を正しく予約する](06-rds.md)　｜　[→ 3-8　小規模 Web アプリは何人からクラウドを使うか](08-web-scale.md)

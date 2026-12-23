@@ -76,4 +76,4 @@
 
 [全体目次](../README.md)　·　[この部の目次](README.md)　·　[用語集](../GLOSSARY.md)
 
-[← 3-7　システム全体を監視し、費用を管理する](../03-aws/07-operations.md)　｜　[→ 4-2　コードから AWS に指示が届くまで](02-language.md)
+[← 3-11　開発者2人の設計判断を追う](../03-aws/11-design-review.md)　｜　[→ 4-2　コードから AWS に指示が届くまで](02-language.md)
