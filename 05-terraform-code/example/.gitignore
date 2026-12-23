@@ -1,0 +1,9 @@
+# ローカルの作業データや秘密を含み得るファイル。依存関係の .terraform.lock.hcl は共有する。
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
