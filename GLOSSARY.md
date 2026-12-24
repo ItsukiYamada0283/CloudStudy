@@ -21,7 +21,7 @@
 | SaaS | 事業者が提供・運用するアプリを使う形態。利用者は業務設定や利用者の権限を管理します。 |
 | パブリッククラウド | 広く一般に提供されるクラウド。自社のデータを閲覧できる範囲は別に設定します。 |
 
-**関連する章**　[1-1 クラウドの特徴](01-cloud-basics/01-what-is-cloud.md) ／ [1-3 サービスと配置の分類](01-cloud-basics/03-service-models.md) ／ [2-1 設備と運用の分担](02-on-premises/01-operations.md)
+**関連する章**　[1-1 クラウドの特徴](01-cloud-basics/01-what-is-cloud.md) ／ [1-3 サービスの分類](01-cloud-basics/03-service-models.md) ／ [2-1 設備と運用の分担](02-on-premises/01-operations.md)
 
 ## 費用と復旧
 
@@ -36,7 +36,7 @@
 | RTO（目標復旧時間） | 障害発生から業務再開までに許容する時間。「何分以内に再開したいか」で考えます。 |
 | RPO（目標復旧時点） | データをどの時点まで復元したいかの目標。「障害直前の何分間までなら失っても許容できるか」で考えます。 |
 
-**関連する章**　[1-4 料金と障害への備え](01-cloud-basics/04-operations.md) ／ [2-2 費用の比較](02-on-premises/02-costs.md) ／ [2-3 障害と復旧](02-on-premises/03-recovery.md) ／ [2-4 三案の比較](02-on-premises/04-decision.md)
+**関連する章**　[1-4 料金と障害への備え](01-cloud-basics/04-operations.md) ／ [2-2 学習・導入・保守と費用](02-on-premises/02-costs.md) ／ [2-3 障害と復旧](02-on-premises/03-recovery.md) ／ [2-4 三案の比較](02-on-premises/04-decision.md)
 
 ## AWS の管理と権限
 
