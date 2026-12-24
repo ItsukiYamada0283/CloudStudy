@@ -36,7 +36,7 @@
 | RTO（目標復旧時間） | 障害発生から業務再開までに許容する時間。「何分以内に再開したいか」で考えます。 |
 | RPO（目標復旧時点） | データをどの時点まで復元したいかの目標。「障害直前の何分間までなら失っても許容できるか」で考えます。 |
 
-**関連する章**　[1-4 料金と障害への備え](01-cloud-basics/04-operations.md) ／ [2-2 費用の比較](02-on-premises/02-costs.md) ／ [2-3 障害と復旧](02-on-premises/03-recovery.md) ／ [2-4 移行の判断](02-on-premises/04-decision.md)
+**関連する章**　[1-4 料金と障害への備え](01-cloud-basics/04-operations.md) ／ [2-2 費用の比較](02-on-premises/02-costs.md) ／ [2-3 障害と復旧](02-on-premises/03-recovery.md) ／ [2-4 配置の判断](02-on-premises/04-decision.md)
 
 ## AWS の管理と権限
 
