@@ -43,17 +43,17 @@ CloudStudy は、**クラウドの利用経験がない IT エンジニア**の�
 
 ### [第3部　AWS の機能を自社実装と比較する](03-aws/README.md)
 
-- [3-1　AWS の地図とアカウント](03-aws/01-regions-and-accounts.md)
-- [3-2　誰に何を許可するか](03-aws/02-iam.md)
-- [3-3　通信の通り道と門番](03-aws/03-vpc.md)
-- [3-4　予約を受け付けるサーバーと負荷分散](03-aws/04-compute.md)
-- [3-5　研修資料を非公開で保管して届ける](03-aws/05-s3.md)
-- [3-6　最後の一席を正しく予約する](03-aws/06-rds.md)
-- [3-7　システム全体を監視し、費用を管理する](03-aws/07-operations.md)
-- [3-8　小規模 Web アプリは何人からクラウドを使うか](03-aws/08-web-scale.md)
-- [3-9　ローカル LLM と Amazon Bedrock を比較する](03-aws/09-local-llm-bedrock.md)
-- [3-10　ログイン・保存・検索・通知をどこまで自社で作るか](03-aws/10-feature-choices.md)
-- [3-11　設計レビューで二案の優劣を説明する](03-aws/11-design-review.md)
+- [3-1　自社設備か AWS か](03-aws/01-regions-and-accounts.md)
+- [3-2　権限管理をどこに置くか](03-aws/02-iam.md)
+- [3-3　通信経路をどう分けるか](03-aws/03-vpc.md)
+- [3-4　仮想マシンと自動増減をどう選ぶか](03-aws/04-compute.md)
+- [3-5　共有ディスクか S3 か](03-aws/05-s3.md)
+- [3-6　PostgreSQL を自社運用するか RDS に任せるか](03-aws/06-rds.md)
+- [3-7　監視を自社構築するか CloudWatch を使うか](03-aws/07-operations.md)
+- [3-8　小規模 Web の最初の構成を決める](03-aws/08-web-scale.md)
+- [3-9　ローカル LLM か Amazon Bedrock か](03-aws/09-local-llm-bedrock.md)
+- [3-10　どの機能を別サービスに切り出すか](03-aws/10-feature-choices.md)
+- [3-11　設計レビューで採用案を決める](03-aws/11-design-review.md)
 
 ### [第4部　Terraform の基本と運用](04-terraform/README.md)
 
@@ -77,7 +77,7 @@ CloudStudy は、**クラウドの利用経験がない IT エンジニア**の�
 | 気になること | 読み比べる章 |
 |---|---|
 | アクセスが集中する時間だけ台数を増やすと、安くなる？ | [費用の試算](02-on-premises/02-costs.md) → [台数の決め方](03-aws/04-compute.md) → [実績の見方](03-aws/07-operations.md) |
-| 二人が同時に申し込んだら、最後の一席はどう守る？ | [共通の実装作業](01-cloud-basics/02-request-journey.md) → [データベースでの同時更新](03-aws/06-rds.md) |
-| 非公開の PDF を受講者だけに渡すには？ | [二つの権限判定](03-aws/02-iam.md) → [配布の仕組み](03-aws/05-s3.md) → [保護設定のコード](05-terraform-code/03-guardrails.md) → [取得失敗の調査](05-terraform-code/05-testing.md) |
+| 同時更新で在庫がマイナスになるのをどう防ぐ？ | [共通の実装作業](01-cloud-basics/02-request-journey.md) → [データベースでの同時更新](03-aws/06-rds.md) |
+| 非公開の PDF を閲覧権限のある人だけに渡すには？ | [二つの権限判定](03-aws/02-iam.md) → [配布の仕組み](03-aws/05-s3.md) → [保護設定のコード](05-terraform-code/03-guardrails.md) → [取得失敗の調査](05-terraform-code/05-testing.md) |
 
 章ごとの数値は、比較や計算のために条件を置いた例です。現在の料金や実際の性能を保証するものではありません。サービスの仕様や用語の定義は各章末の参考資料から確認できます。

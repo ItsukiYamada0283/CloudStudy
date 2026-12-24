@@ -80,4 +80,4 @@ A と C の差は月平均2,500円、作業時間に換算すると月30分で�
 
 [全体目次](../README.md)　·　[この部の目次](README.md)　·　[用語集](../GLOSSARY.md)
 
-[← 2-3　障害が起きたときの違いを比べる](03-recovery.md)　｜　[→ 3-1　AWS の地図とアカウント](../03-aws/01-regions-and-accounts.md)
+[← 2-3　障害が起きたときの違いを比べる](03-recovery.md)　｜　[→ 3-1　自社設備か AWS か](../03-aws/01-regions-and-accounts.md)
