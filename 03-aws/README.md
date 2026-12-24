@@ -15,3 +15,4 @@
 - [3-9　文章要約をローカル LLM と Amazon Bedrock で比べる](09-local-llm-bedrock.md)
 - [3-10　検索・メール・待ち行列をどこまで任せるか](10-feature-choices.md)
 - [3-11　設計レビューで採用案を決める](11-design-review.md)
+- [第1〜3部の総括　Web アプリにクラウドを使うメリット](12-cloud-benefits.md)

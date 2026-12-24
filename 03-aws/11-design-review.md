@@ -56,4 +56,4 @@ flowchart TD
 
 [全体目次](../README.md)　·　[この部の目次](README.md)　·　[用語集](../GLOSSARY.md)
 
-← [3-10　検索・メール・待ち行列をどこまで任せるか](10-feature-choices.md)　｜　→ [4-1　インフラの設計をコードに残す](../04-terraform/01-iac.md)
+← [3-10　検索・メール・待ち行列をどこまで任せるか](10-feature-choices.md)　｜　→ [第1〜3部の総括　Web アプリにクラウドを使うメリット](12-cloud-benefits.md)

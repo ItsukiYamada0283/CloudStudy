@@ -45,8 +45,9 @@
 - [3-9　文章要約をローカル LLM と Amazon Bedrock で比べる](03-aws/09-local-llm-bedrock.md)
 - [3-10　検索・メール・待ち行列をどこまで任せるか](03-aws/10-feature-choices.md)
 - [3-11　設計レビューで採用案を決める](03-aws/11-design-review.md)
+- [第1〜3部の総括　Web アプリにクラウドを使うメリット](03-aws/12-cloud-benefits.md)
 
-### [第4部Terraform の基本と運用](04-terraform/README.md)
+### [第4部　Terraform の基本と運用](04-terraform/README.md)
 
 - [4-1　インフラの設計をコードに残す](04-terraform/01-iac.md)
 - [4-2　コードから AWS に指示が届くまで](04-terraform/02-language.md)

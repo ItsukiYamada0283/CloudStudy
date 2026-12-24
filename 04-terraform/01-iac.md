@@ -80,4 +80,4 @@
 
 [全体目次](../README.md)　·　[この部の目次](README.md)　·　[用語集](../GLOSSARY.md)
 
-[← 3-11　設計レビューで採用案を決める](../03-aws/11-design-review.md)　｜　[→ 4-2　コードから AWS に指示が届くまで](02-language.md)
+[← 第1〜3部の総括　Web アプリにクラウドを使うメリット](../03-aws/12-cloud-benefits.md)　｜　[→ 4-2　コードから AWS に指示が届くまで](02-language.md)
